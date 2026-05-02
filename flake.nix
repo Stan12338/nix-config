@@ -24,6 +24,11 @@
     };
     nixcord.url = "github:FlameFlag/nixcord";
     nix-flatpak.url = "github:gmodena/nix-flatpak/?ref=latest";
+    lazyvim.url = "github:pfassina/lazyvim-nix";
+    ani-cli-src = {
+      url = "github:pystardust/ani-cli";
+      flake = false;
+    };
   };
 
   outputs =
@@ -37,10 +42,12 @@
       matugen,
       nixcord,
       nix-flatpak,
+      lazyvim,
       ...
     }@inputs:
     let
       system = "x86_64-linux";
+
     in
     {
       formatter.${system} = nixpkgs.legacyPackages.${system}.alejandra;
@@ -53,6 +60,13 @@
             ./hosts/stan-pc/configuration.nix
             home-manager.nixosModules.home-manager
             nix-flatpak.nixosModules.nix-flatpak
+
+            {
+              nixpkgs.overlays = [
+                (import ./modules/pkgs/ani-cli.nix)
+              ];
+            }
+
             {
               home-manager = {
                 useGlobalPkgs = true;

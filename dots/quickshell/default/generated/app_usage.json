@@ -1,9 +1,9 @@
 {
     "usage": {
         "LocalSend": {
-            "count": 3,
+            "count": 4,
             "firstUsed": 1775385921728,
-            "lastUsed": 1777459455405
+            "lastUsed": 1777638586374
         },
         "Modrinth App": {
             "count": 2,
@@ -36,9 +36,9 @@
             "lastUsed": 1777081671241
         },
         "dev.zed.Zed": {
-            "count": 15,
+            "count": 18,
             "firstUsed": 1775375334926,
-            "lastUsed": 1777627186938
+            "lastUsed": 1777691703820
         },
         "nemo": {
             "count": 1,
@@ -51,14 +51,14 @@
             "lastUsed": 1777369063456
         },
         "org.prismlauncher.PrismLauncher": {
-            "count": 32,
+            "count": 33,
             "firstUsed": 1775571023090,
-            "lastUsed": 1777024964657
+            "lastUsed": 1777683389143
         },
         "org.vinegarhq.Sober": {
-            "count": 30,
+            "count": 32,
             "firstUsed": 1775466542846,
-            "lastUsed": 1776923176764
+            "lastUsed": 1777691569385
         },
         "proton.vpn.app.gtk": {
             "count": 7,

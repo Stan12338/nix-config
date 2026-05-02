@@ -55,7 +55,6 @@
       };
     };
     home.packages = with pkgs; [
-      ani-cli
       inxi
       ripgrep
       fd

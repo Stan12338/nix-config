@@ -14,7 +14,7 @@
       cava
       pfetch
       rofi
-      swww
+      awww
       fastfetch
       tty-clock
       inputs.matugen.packages.${system}.default

@@ -6,6 +6,7 @@
   };
 
   config = lib.mkIf config.media.enable {
+
     home.packages = with pkgs; [
       upscayl
       obs-studio
@@ -13,6 +14,7 @@
       pavucontrol
       yt-dlp
       foliate
+      inputs.self.packages.${pkgs.system}.ani-cli
     ];
     programs.mpv = {
       enable = true;
