@@ -2,12 +2,18 @@
 
 {
   imports = [
+    inputs.chaotic.nixosModules.default
   ];
   options = {
     base.enable = lib.mkEnableOption "enables base packages";
   };
 
+
+
   config = lib.mkIf config.base.enable {
+    nixpkgs.overlays = [
+      inputs.chaotic.overlays.default
+    ];
     nix.settings.experimental-features = ["nix-command" "flakes" ];
     environment.systemPackages = with pkgs; [
       git
@@ -41,10 +47,95 @@
       temurin-bin-21
       temurin-bin-17
       zulu25
+      sbctl
+      systemd-boot-cachyos-signed
 
     ];
+    chaotic.cachyos-eac.enable = true;
+    specialisation.eac.configuration = {
+      boot.kernelPackages = lib.mkForce pkgs.linuxPackages_cachyos-eac-bin;
+
+      nixpkgs.config.allowUnfreePackages = [
+        "epic-games-launcher"
+      ];
+
+      environment.systemPackages = with pkgs; [
+        epic-games-launcher
+      ];
+
+      hardware.nvidia.branch = "stable";
+      hardware.nvidia.open = lib.mkForce true;
+    };
+    system.activationScripts.cachyosEacBoot.text = ''
+      set -eu
+
+      eac_system="/nix/var/nix/profiles/system/specialisation/eac"
+      boot_dir="/boot"
+
+      echo "Updating CachyOS EAC boot files..."
+
+      # Never accidentally write boot files to the root filesystem.
+      if ! mountpoint -q "$boot_dir"; then
+        echo "ERROR: /boot is not mounted; skipping EAC boot update."
+        exit 1
+      fi
+
+      # Make sure the new specialisation actually contains everything.
+      for file in kernel initrd init; do
+        if [ ! -e "$eac_system/$file" ]; then
+          echo "ERROR: Missing EAC specialisation file: $eac_system/$file"
+          exit 1
+        fi
+      done
+
+      install -d -m 0755 \
+        "$boot_dir/EFI/cachyos-eac" \
+        "$boot_dir/loader/entries"
+
+      # Copy the original CachyOS-signed kernel and initrd unchanged.
+      install -m 0644 "$eac_system/kernel" \
+        "$boot_dir/EFI/cachyos-eac/vmlinuz.new"
+      mv -f "$boot_dir/EFI/cachyos-eac/vmlinuz.new" \
+        "$boot_dir/EFI/cachyos-eac/vmlinuz"
+
+      install -m 0644 "$eac_system/initrd" \
+        "$boot_dir/EFI/cachyos-eac/initrd.new"
+      mv -f "$boot_dir/EFI/cachyos-eac/initrd.new" \
+        "$boot_dir/EFI/cachyos-eac/initrd"
+
+      # Keep the init path stable across NixOS generations.
+      cat > "$boot_dir/loader/entries/cachyos-eac.conf.new" <<EOF
+      title CachyOS EAC (NixOS)
+      linux /EFI/cachyos-eac/vmlinuz
+      initrd /EFI/cachyos-eac/initrd
+      options init=/nix/var/nix/profiles/system/specialisation/eac/init ${lib.concatStringsSep " " config.specialisation.eac.configuration.boot.kernelParams}
+      EOF
+
+      mv -f "$boot_dir/loader/entries/cachyos-eac.conf.new" \
+        "$boot_dir/loader/entries/cachyos-eac.conf"
+
+      echo "CachyOS EAC boot files updated successfully."
+    '';
     services.xserver.enable = true;
     services.displayManager.sddm.enable = true;
+    boot.lanzaboote = {
+      enable=true;
+      pkiBundle="/var/lib/sbctl";
+    };
+    boot.loader.systemd-boot = {
+      edk2-uefi-shell.enable = true;
+      extraEntries = {
+        "cachyos.conf" = ''
+          title CachyOS (Fortnite EAC)
+          efi /EFI/edk2-uefi-shell/shellx64.efi
+          options -nointerrupt -nomap -noversion -exit "HD(Part,GPT,a039445f-c64c-4529-b5fd-283b2ddddcbb)/\EFI\systemd\systemd-bootx64.efi"
+        '';
+      };
+    };
+    boot.loader.systemd-boot.configurationLimit = 10;
+
+
+
     services.displayManager.sddm.wayland.enable = true;
     services.desktopManager.plasma6.enable = true;
 
@@ -71,7 +162,7 @@
     environment.etc."xdg/menus/applications.menu".source = "${pkgs.kdePackages.plasma-workspace}/etc/xdg/menus/plasma-applications.menu";
     security.polkit.enable = true;
     services.dbus.enable = true;
-    boot.loader.systemd-boot.enable = true;
+    boot.loader.systemd-boot.enable = lib.mkForce false;
     boot.loader.efi.canTouchEfiVariables = true;
     nixpkgs.config.allowUnfree = true;
     hardware.bluetooth = {
@@ -130,6 +221,11 @@
       libxrandr
       libxxf86vm
     ];
+
+    networking.getaddrinfo.precedence = {
+      "::ffff:0:0/96" = 100;
+    };
+
 
 
 

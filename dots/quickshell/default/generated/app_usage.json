@@ -61,9 +61,14 @@
             "lastUsed": 1777081671241
         },
         "dev.zed.Zed": {
-            "count": 102,
+            "count": 106,
             "firstUsed": 1775375334926,
-            "lastUsed": 1796373652690
+            "lastUsed": 1796390803132
+        },
+        "epic-games-launcher": {
+            "count": 3,
+            "firstUsed": 1796383965588,
+            "lastUsed": 1796390649050
         },
         "floorp": {
             "count": 1,
@@ -111,9 +116,9 @@
             "lastUsed": 1794999117215
         },
         "org.vinegarhq.Sober": {
-            "count": 280,
+            "count": 281,
             "firstUsed": 1775466542846,
-            "lastUsed": 1796288494741
+            "lastUsed": 1796385073460
         },
         "proton.vpn.app.gtk": {
             "count": 40,

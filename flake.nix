@@ -9,6 +9,11 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    lanzaboote = {
+      url="github:nix-community/lanzaboote/v1.2.0";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     # zen-browser.url = "github:youwen5/zen-browser-flake";
     # zen-browser.inputs.nixpkgs.follows = "nixpkgs";
     zen-browser = {
@@ -18,6 +23,7 @@
         home-manager.follows = "home-manager";
       };
     };
+    chaotic.url = "github:chaotic-cx/nyx/nyxpkgs-unstable";
 
     bedrock-on-linux = {
       url = "github:Wyze3306/BedrockOnLinux";
@@ -61,6 +67,7 @@
       lazyvim,
       # mangowm,
       bedrock-on-linux,
+      lanzaboote,
       ...
     }@inputs:
     let
@@ -78,6 +85,7 @@
             ./hosts/stan-pc/configuration.nix
             home-manager.nixosModules.home-manager
             nix-flatpak.nixosModules.nix-flatpak
+            lanzaboote.nixosModules.lanzaboote
             # mangowm.nixosModules.mango
             {
               nixpkgs.overlays = [
