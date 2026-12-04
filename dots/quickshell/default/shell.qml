@@ -19,11 +19,13 @@ import qs.modules.settings
 import qs.modules.mpris
 import qs.modules.background
 import qs.modules.notificationPanel
+import qs.modules.imageOverlayer
 
 
 import qs.fakedows.modules.bar
 import qs.fakedows.modules.controlPanel
 import qs.fakedows.modules.startMenu
+
 
 ShellRoot {
 
@@ -50,9 +52,11 @@ ShellRoot {
             PowerMenu {}
             MprisPanel {}
             Settings {}
+            NotificationOsd {}
+            ImageOverlayer {}
             LazyLoader {
                 loading: true
-                NotificationOsd {}
+
                 NotificationPanel {}
             }
 

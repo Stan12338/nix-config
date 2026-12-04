@@ -7,6 +7,11 @@
   };
 
   config = lib.mkIf config.cli.enable {
+    home.sessionVariables = {
+        QT_SCALE_FACTOR = "1";
+        QT_ENABLE_HIGHDPI_SCALING = "0";
+      };
+
     programs.starship = {
         enable = true;
 
@@ -41,7 +46,8 @@
         editflake = "sudo nvim /etc/nixos/flake.nix";
         search = "nix search nixpkgs";
         cmatrix = "cmatrix -C blue";
-  ff = "fastfetch";
+        zen = "zen-beta";
+        ff = "fastfetch";
       };
       history.size = 10000;
       history.ignoreAllDups = true;

@@ -1,14 +1,9 @@
-final: prev: {
+inputs: final: prev: {
   ani-cli = prev.stdenv.mkDerivation {
     pname = "ani-cli";
     version = "git";
 
-    src = prev.fetchFromGitHub {
-      owner = "pystardust";
-      repo = "ani-cli";
-      rev = "main";
-      sha256 = prev.lib.fakeSha256;
-    };
+    src = inputs.ani-cli-src;
 
     dontBuild = true;
 

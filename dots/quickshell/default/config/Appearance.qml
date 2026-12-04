@@ -14,6 +14,8 @@ Singleton {
     property bool isDark: true
     property string scheme: "scheme-tonal-spot"
     property string wallpaper: ""
+    property string overlayedImage: ""
+    property real overlayOpacity: 0.5
     property var colors: JSON.parse(colorsJsonFile.text()).colors[isDark ? "dark" : "light"]
     property string configFilePath: Quickshell.shellDir + "/generated/config.json"
     property bool configDataLoaded: false
@@ -62,6 +64,14 @@ Singleton {
                 root.wallpaper = configJsonAdapter.config.wallpaper
             }
 
+            if (configJsonAdapter.config.overlayedImage !== undefined && configJsonAdapter.config.overlayedImage !== "") {
+                root.overlayedImage = configJsonAdapter.config.overlayedImage
+            }
+
+            if (configJsonAdapter.config.overlayOpacity !== undefined) {
+                root.overlayOpacity = configJsonAdapter.config.overlayOpacity
+            }
+
             if (configJsonAdapter.config.isDark !== undefined) {
                 root.isDark = configJsonAdapter.config.isDark
             }
@@ -91,6 +101,7 @@ Singleton {
                 root.autoClearDays = configJsonAdapter.config.autoClearDays
             }
 
+
             root.configDataLoaded = true
             isLoadingFromFile = false
         }
@@ -105,6 +116,8 @@ Singleton {
             id: configJsonAdapter
             property var config: ({
                 wallpaper: "",
+                overlayedImage: "",
+                overlayOpacity: 0.5,
                 isDark: true,
                 scheme: "scheme-tonal-spot",
                 barType: "floating",
@@ -126,6 +139,14 @@ Singleton {
     onSilentChanged: if (readyToSave) saveConfig()
     onAutoClearDaysChanged: if (readyToSave) saveConfig()
 
+    onOverlayedImageChanged: {
+        if (readyToSave && !isUpdatingConfig && root.overlayedImage !== configJsonAdapter.config.overlayedImage) {
+            saveConfig()
+        }
+    }
+
+    onOverlayOpacityChanged: if (readyToSave) saveConfig()
+
     onWallpaperChanged: {
         if (readyToSave && !isFromMatugenIPC && root.wallpaper !== configJsonAdapter.config.wallpaper) {
             saveConfig()
@@ -135,6 +156,8 @@ Singleton {
     function saveConfig() {
         configJsonAdapter.config = {
             wallpaper: root.wallpaper,
+            overlayedImage: root.overlayedImage,
+            overlayOpacity: root.overlayOpacity,
             isDark: root.isDark,
             scheme: root.scheme,
             barType: root.barType,
@@ -227,6 +250,40 @@ Singleton {
             saveConfig()
         }
 
+    }
+
+    // Sets the currently overlayed image (path or file:// URL string).
+    // Pass an empty string to clear/remove the overlay.
+    function setOverlayedImage(path) {
+        if (root.overlayedImage === path) {
+            return
+        }
+
+        isUpdatingConfig = true
+        root.overlayedImage = path
+        isUpdatingConfig = false
+
+        if (configDataLoaded) {
+            saveConfig()
+        }
+    }
+
+    // Sets the overlay's transparency. value is a real between 0.0 (fully
+    // transparent / invisible) and 1.0 (fully opaque).
+    function setOverlayOpacity(value) {
+        var clamped = Math.max(0, Math.min(1, value))
+
+        if (root.overlayOpacity === clamped) {
+            return
+        }
+
+        isUpdatingConfig = true
+        root.overlayOpacity = clamped
+        isUpdatingConfig = false
+
+        if (configDataLoaded) {
+            saveConfig()
+        }
     }
 
 }

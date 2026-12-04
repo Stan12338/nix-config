@@ -10,6 +10,9 @@
       steam
       protonup-qt
       prismlauncher
+      steam-run
+
     ];
+
   };
 }

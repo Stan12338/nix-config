@@ -12,7 +12,6 @@
       slurp
       grim
       proton-vpn
-      thunar
       brave
     ];
   };

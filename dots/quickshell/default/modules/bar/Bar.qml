@@ -74,6 +74,7 @@ Scope {
                             spacing: 8
                             AppLauncherButton {}
                             Date {}
+                            OpenImageOverlayer {}
 
 
                         }

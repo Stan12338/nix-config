@@ -29,8 +29,12 @@
 
   users.users.stan = {
     isNormalUser = true;
-    extraGroups = [ "wheel" "networkmanager" "input" ];
+    extraGroups = [ "wheel" "networkmanager" "input" "plugdev" ];
   };
+
+  nixpkgs.config.permittedInsecurePackages = [
+    "pnpm-10.29.2"
+  ];
 
   system.stateVersion = "25.11";
 

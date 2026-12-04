@@ -1,34 +1,59 @@
 {
     "usage": {
+        "Hollow Knight": {
+            "count": 3,
+            "firstUsed": 1778932544869,
+            "lastUsed": 1779082150530
+        },
         "LocalSend": {
-            "count": 4,
+            "count": 33,
             "firstUsed": 1775385921728,
-            "lastUsed": 1777638586374
+            "lastUsed": 1794816770302
         },
         "Modrinth App": {
-            "count": 2,
+            "count": 4,
             "firstUsed": 1775447927254,
-            "lastUsed": 1775570488816
+            "lastUsed": 1793860930730
+        },
+        "bedrock-on-linux": {
+            "count": 47,
+            "firstUsed": 1790821038823,
+            "lastUsed": 1793442995562
+        },
+        "blender": {
+            "count": 55,
+            "firstUsed": 1779263121087,
+            "lastUsed": 1790423223523
         },
         "brave-browser": {
-            "count": 6,
+            "count": 46,
             "firstUsed": 1775629559811,
-            "lastUsed": 1777265538581
+            "lastUsed": 1793419353998
         },
         "code": {
-            "count": 2,
+            "count": 4,
             "firstUsed": 1775379551928,
-            "lastUsed": 1775380928261
+            "lastUsed": 1781354009406
         },
         "com.github.johnfactotum.Foliate": {
-            "count": 1,
+            "count": 2,
             "firstUsed": 1775578571318,
-            "lastUsed": 1775578571318
+            "lastUsed": 1781435274744
+        },
+        "com.github.tchx84.Flatseal": {
+            "count": 1,
+            "firstUsed": 1782030217325,
+            "lastUsed": 1782030217325
+        },
+        "com.mitchellh.ghostty": {
+            "count": 3,
+            "firstUsed": 1779508046540,
+            "lastUsed": 1779508050183
         },
         "com.obsproject.Studio": {
-            "count": 1,
+            "count": 16,
             "firstUsed": 1776413107599,
-            "lastUsed": 1776413107599
+            "lastUsed": 1794707014217
         },
         "com.rtosta.zapzap": {
             "count": 3,
@@ -36,44 +61,79 @@
             "lastUsed": 1777081671241
         },
         "dev.zed.Zed": {
-            "count": 18,
+            "count": 102,
             "firstUsed": 1775375334926,
-            "lastUsed": 1777691703820
+            "lastUsed": 1796373652690
+        },
+        "floorp": {
+            "count": 1,
+            "firstUsed": 1790146244885,
+            "lastUsed": 1790146244885
         },
         "nemo": {
-            "count": 1,
+            "count": 2,
             "firstUsed": 1777238604572,
-            "lastUsed": 1777238604572
+            "lastUsed": 1783054924208
+        },
+        "net.codelogistics.clicker": {
+            "count": 7,
+            "firstUsed": 1782030173804,
+            "lastUsed": 1782112064216
         },
         "org.godotengine.Godot4.6": {
-            "count": 2,
+            "count": 3,
             "firstUsed": 1777368904932,
-            "lastUsed": 1777369063456
+            "lastUsed": 1780120589875
+        },
+        "org.kde.kate": {
+            "count": 1,
+            "firstUsed": 1795351096313,
+            "lastUsed": 1795351096313
+        },
+        "org.kde.kinfocenter": {
+            "count": 1,
+            "firstUsed": 1789718679243,
+            "lastUsed": 1789718679243
+        },
+        "org.kde.kwrite": {
+            "count": 1,
+            "firstUsed": 1795351079184,
+            "lastUsed": 1795351079184
+        },
+        "org.kde.plasma.emojier": {
+            "count": 1,
+            "firstUsed": 1782752472626,
+            "lastUsed": 1782752472626
         },
         "org.prismlauncher.PrismLauncher": {
-            "count": 33,
+            "count": 84,
             "firstUsed": 1775571023090,
-            "lastUsed": 1777683389143
+            "lastUsed": 1794999117215
         },
         "org.vinegarhq.Sober": {
-            "count": 32,
+            "count": 280,
             "firstUsed": 1775466542846,
-            "lastUsed": 1777691569385
+            "lastUsed": 1796288494741
         },
         "proton.vpn.app.gtk": {
-            "count": 7,
+            "count": 40,
             "firstUsed": 1775481396449,
-            "lastUsed": 1777204889288
+            "lastUsed": 1795932642684
+        },
+        "protonup-qt": {
+            "count": 2,
+            "firstUsed": 1781254198182,
+            "lastUsed": 1787400459744
         },
         "spotify": {
-            "count": 1,
+            "count": 3,
             "firstUsed": 1776413545037,
-            "lastUsed": 1776413545037
+            "lastUsed": 1779183893660
         },
         "steam": {
-            "count": 1,
+            "count": 14,
             "firstUsed": 1776946381409,
-            "lastUsed": 1776946381409
+            "lastUsed": 1793462763567
         },
         "systemsettings": {
             "count": 1,
@@ -81,9 +141,29 @@
             "lastUsed": 1775629593948
         },
         "vesktop": {
-            "count": 8,
+            "count": 64,
             "firstUsed": 1775920665449,
-            "lastUsed": 1777179680208
+            "lastUsed": 1790068998883
+        },
+        "via-nativia": {
+            "count": 5,
+            "firstUsed": 1779704694253,
+            "lastUsed": 1785413008879
+        },
+        "vlc": {
+            "count": 3,
+            "firstUsed": 1781863616497,
+            "lastUsed": 1789954903760
+        },
+        "zen": {
+            "count": 1,
+            "firstUsed": 1789030361306,
+            "lastUsed": 1789030361306
+        },
+        "zen-beta": {
+            "count": 9,
+            "firstUsed": 1790173913327,
+            "lastUsed": 1793419391528
         }
     }
 }

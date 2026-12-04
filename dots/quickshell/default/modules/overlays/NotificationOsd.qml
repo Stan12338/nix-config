@@ -191,7 +191,7 @@ Variants {
                                 }
 
                                 function startDismissAnimation() {
-                                    if (removing) { 
+                                    if (removing) {
                                         return
                                     }
                                     slideOffset = 400

@@ -11,6 +11,8 @@
     {
       xdg.configFile."quickshell/default".source = lib.mkDefault
         (config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/nixos/dots/quickshell/default");
+        xdg.configFile."quickshell/new".source = lib.mkDefault
+          (config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/nixos/dots/quickshell/new");
       xdg.configFile."niri".source = lib.mkDefault
         (config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/nixos/dots/niri");
       xdg.configFile."hypr".source = lib.mkDefault
@@ -35,6 +37,8 @@
         (config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/nixos/dots/kitty");
       xdg.configFile."zed".source = lib.mkDefault
         (config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/nixos/dots/zed");
+      xdg.configFile."mango".source = lib.mkDefault
+        (config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/nixos/dots/mango");
     }
     (lib.mkIf config.dotfiles.laptop.enable {
       xdg.configFile."niri".source = lib.mkForce

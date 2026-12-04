@@ -16,5 +16,12 @@
       "org.vinegarhq.Sober"
       "com.github.tchx84.Flatseal"
     ];
+    services.flatpak.overrides = {
+      "org.vinegarhq.Sober" = {
+        Environment = {
+          SOBER_USE_NEW_TEXT_RENDERER = "1";
+        };
+      };
+    };
   };
 }

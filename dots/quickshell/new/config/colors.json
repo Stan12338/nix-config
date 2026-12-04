@@ -1,0 +1,135 @@
+{
+  "colors": {
+    "light": {
+      "cPrimary": "#29638a",
+      "cOnPrimary": "#ffffff",
+      "cPrimaryContainer": "#cbe6ff",
+      "cOnPrimaryContainer": "#001e30",
+
+      "cPrimaryFixed": "#cbe6ff",
+      "cPrimaryFixedDim": "#97ccf9",
+      "cOnPrimaryFixed": "#001e30",
+      "cOnPrimaryFixedVariant": "#024b71",
+
+      "cSecondary": "#50606f",
+      "cOnSecondary": "#ffffff",
+      "cSecondaryContainer": "#d4e4f6",
+      "cOnSecondaryContainer": "#0d1d29",
+
+      "cSecondaryFixed": "#d4e4f6",
+      "cSecondaryFixedDim": "#b8c8d9",
+      "cOnSecondaryFixed": "#0d1d29",
+      "cOnSecondaryFixedVariant": "#394856",
+
+      "cTertiary": "#66587b",
+      "cOnTertiary": "#ffffff",
+      "cTertiaryContainer": "#ecdcff",
+      "cOnTertiaryContainer": "#211634",
+
+      "cTertiaryFixed": "#ecdcff",
+      "cTertiaryFixedDim": "#d0bfe7",
+      "cOnTertiaryFixed": "#211634",
+      "cOnTertiaryFixedVariant": "#4d4162",
+
+      "cError": "#ba1a1a",
+      "cOnError": "#ffffff",
+      "cErrorContainer": "#ffdad6",
+      "cOnErrorContainer": "#410002",
+
+      "cBackground": "#f7f9ff",
+      "cOnBackground": "#181c20",
+
+      "cSurface": "#f7f9ff",
+      "cSurfaceDim": "#d7dadf",
+      "cSurfaceBright": "#f7f9ff",
+
+      "cSurfaceContainerLowest": "#ffffff",
+      "cSurfaceContainerLow": "#f1f4f9",
+      "cSurfaceContainer": "#ebeef3",
+      "cSurfaceContainerHigh": "#e5e8ed",
+      "cSurfaceContainerHighest": "#e0e3e8",
+
+      "cOnSurface": "#181c20",
+      "cSurfaceVariant": "#dee3ea",
+      "cOnSurfaceVariant": "#41474d",
+
+      "cOutline": "#72787e",
+      "cOutlineVariant": "#c1c7ce",
+
+      "cShadow": "#000000",
+      "cScrim": "#000000",
+
+      "cInverseSurface": "#2d3135",
+      "cInverseOnSurface": "#eef1f6",
+      "cInversePrimary": "#97ccf9",
+
+      "cSourceColor": "#385973"
+    },
+
+    "dark": {
+      "cPrimary": "#97ccf9",
+      "cOnPrimary": "#003450",
+      "cPrimaryContainer": "#024b71",
+      "cOnPrimaryContainer": "#cbe6ff",
+
+      "cPrimaryFixed": "#cbe6ff",
+      "cPrimaryFixedDim": "#97ccf9",
+      "cOnPrimaryFixed": "#001e30",
+      "cOnPrimaryFixedVariant": "#024b71",
+
+      "cSecondary": "#b8c8d9",
+      "cOnSecondary": "#22323f",
+      "cSecondaryContainer": "#394856",
+      "cOnSecondaryContainer": "#d4e4f6",
+
+      "cSecondaryFixed": "#d4e4f6",
+      "cSecondaryFixedDim": "#b8c8d9",
+      "cOnSecondaryFixed": "#0d1d29",
+      "cOnSecondaryFixedVariant": "#394856",
+
+      "cTertiary": "#d0bfe7",
+      "cOnTertiary": "#362b4a",
+      "cTertiaryContainer": "#4d4162",
+      "cOnTertiaryContainer": "#ecdcff",
+
+      "cTertiaryFixed": "#ecdcff",
+      "cTertiaryFixedDim": "#d0bfe7",
+      "cOnTertiaryFixed": "#211634",
+      "cOnTertiaryFixedVariant": "#4d4162",
+
+      "cError": "#ffb4ab",
+      "cOnError": "#690005",
+      "cErrorContainer": "#93000a",
+      "cOnErrorContainer": "#ffdad6",
+
+      "cBackground": "#101417",
+      "cOnBackground": "#e0e3e8",
+
+      "cSurface": "#101417",
+      "cSurfaceDim": "#101417",
+      "cSurfaceBright": "#363a3e",
+
+      "cSurfaceContainerLowest": "#0b0f12",
+      "cSurfaceContainerLow": "#181c20",
+      "cSurfaceContainer": "#1c2024",
+      "cSurfaceContainerHigh": "#262a2e",
+      "cSurfaceContainerHighest": "#313539",
+
+      "cOnSurface": "#e0e3e8",
+      "cSurfaceVariant": "#41474d",
+      "cOnSurfaceVariant": "#c1c7ce",
+
+      "cOutline": "#8b9198",
+      "cOutlineVariant": "#41474d",
+
+      "cShadow": "#000000",
+      "cScrim": "#000000",
+
+      "cInverseSurface": "#e0e3e8",
+      "cInverseOnSurface": "#2d3135",
+      "cInversePrimary": "#29638a",
+
+      "cSourceColor": "#385973"
+    }
+  }
+}

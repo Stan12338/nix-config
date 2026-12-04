@@ -1,12 +1,14 @@
 {
     "config": {
-        "autoClearDays": 1,
+        "autoClearDays": 3,
         "barBgEnabled": true,
         "barType": "floating",
         "fakedows": false,
         "isDark": true,
-        "scheme": "scheme-vibrant",
+        "overlayOpacity": 1,
+        "overlayedImage": "/home/stan/Downloads/METAL BUILD Devise Exia_11image.jpg",
+        "scheme": "scheme-tonal-spot",
         "silent": false,
-        "wallpaper": "/home/stan/Pictures/Wallpapers/senku-rocket.jpg"
+        "wallpaper": "/home/stan/Pictures/Wallpapers/wp12329531.png"
     }
 }

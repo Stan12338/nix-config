@@ -1,0 +1,14 @@
+{
+    "config": {
+        "autoClearDays": 3,
+        "barBgEnabled": true,
+        "barType": "floating",
+        "fakedows": false,
+        "isDark": true,
+        "overlayOpacity": 0.5,
+        "overlayedImage": "",
+        "scheme": "scheme-tonal-spot",
+        "silent": false,
+        "wallpaper": ""
+    }
+}

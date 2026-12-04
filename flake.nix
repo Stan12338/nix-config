@@ -9,19 +9,31 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    zen-browser.url = "github:youwen5/zen-browser-flake";
-    zen-browser.inputs.nixpkgs.follows = "nixpkgs";
+    # zen-browser.url = "github:youwen5/zen-browser-flake";
+    # zen-browser.inputs.nixpkgs.follows = "nixpkgs";
+    zen-browser = {
+      url = "github:0xc000022070/zen-browser-flake";
+      inputs = {
+        nixpkgs.follows = "nixpkgs";
+        home-manager.follows = "home-manager";
+      };
+    };
+
+    bedrock-on-linux = {
+      url = "github:Wyze3306/BedrockOnLinux";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
 
     quickshell = {
       url = "git+https://git.outfoxxed.me/outfoxxed/quickshell";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    hyprland.url = "github:hyprwm/Hyprland";
+    # hyprland = {
+    #   url = "github:hyprwm/Hyprland";
+    #   inputs.nixpkgs.follows = "nixpkgs";
+    # };
     spicetify-nix.url = "github:Gerg-L/spicetify-nix";
-    matugen = {
-      url = "github:/InioX/Matugen";
-    };
     nixcord.url = "github:FlameFlag/nixcord";
     nix-flatpak.url = "github:gmodena/nix-flatpak/?ref=latest";
     lazyvim.url = "github:pfassina/lazyvim-nix";
@@ -29,6 +41,11 @@
       url = "github:pystardust/ani-cli";
       flake = false;
     };
+    # mangowm = {
+    #   url = "github:mangowm/mango";
+    #   inputs.nixpkgs.follows = "nixpkgs";
+    # };
+
   };
 
   outputs =
@@ -39,10 +56,11 @@
       zen-browser,
       quickshell,
       spicetify-nix,
-      matugen,
       nixcord,
       nix-flatpak,
       lazyvim,
+      # mangowm,
+      bedrock-on-linux,
       ...
     }@inputs:
     let
@@ -60,10 +78,10 @@
             ./hosts/stan-pc/configuration.nix
             home-manager.nixosModules.home-manager
             nix-flatpak.nixosModules.nix-flatpak
-
+            # mangowm.nixosModules.mango
             {
               nixpkgs.overlays = [
-                (import ./modules/pkgs/ani-cli.nix)
+                (import ./modules/pkgs/ani-cli.nix inputs)
               ];
             }
 

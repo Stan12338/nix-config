@@ -31,7 +31,7 @@
 
     users.users.stan = {
       isNormalUser = true;
-      extraGroups = [ "wheel" "networkmanager" ];
+      extraGroups = [ "wheel" "networkmanager" "input" "plugdev" ];
     };
 
     environment.sessionVariables = {

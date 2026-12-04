@@ -21,9 +21,9 @@
 
     home.packages = with pkgs; [
       vscode
-      rustc
-      cargo
-      rustfmt
+      # rustc
+      # cargo
+      # rustfmt
       zed-editor
       gnumake
       gcc
@@ -37,7 +37,7 @@
     programs.git = {
       enable = true;
       settings.user.name = "Stanley Morrish";
-      settings.user.email = "notstanssecondacc@gmail.com";
+      settings.user.email = "morrishstanley@gmail.com";
     };
 
 

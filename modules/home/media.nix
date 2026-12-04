@@ -14,7 +14,8 @@
       pavucontrol
       yt-dlp
       foliate
-      inputs.self.packages.${pkgs.system}.ani-cli
+      ani-cli
+      ffmpeg
     ];
     programs.mpv = {
       enable = true;
