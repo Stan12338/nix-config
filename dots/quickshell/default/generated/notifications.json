@@ -2,6 +2,83 @@
     "data": {
         "notifications": [
             {
+                "appIcon": "kdeconnect",
+                "appName": "KDE Connect",
+                "body": "マーハ編①｜TVアニメ『世界最高の暗殺者、異世界貴族に転生する Season2』2027年1月放送開始！: For you: KADOKAWAanime",
+                "id": 5,
+                "image": "image://qsimage/5/1",
+                "read": false,
+                "summary": "RVX",
+                "time": 1796400367712,
+                "urgency": 1
+            },
+            {
+                "appIcon": "kdeconnect",
+                "appName": "KDE Connect",
+                "body": "APKpure: APKPure and 42 others apps have new versions, go and update!",
+                "id": 4,
+                "image": "image://qsimage/4/1",
+                "read": false,
+                "summary": "APKPure",
+                "time": 1796399989546,
+                "urgency": 1
+            },
+            {
+                "appIcon": "kdeconnect",
+                "appName": "KDE Connect",
+                "body": "Add everyone you know (AEYK): 👋 ~ ~عمر مــحــمــد ~ wants to talk now. Join the conversation!",
+                "id": 3,
+                "image": "image://qsimage/3/1",
+                "read": false,
+                "summary": "WhatsApp",
+                "time": 1796399785237,
+                "urgency": 1
+            },
+            {
+                "appIcon": "file:///home/stan/Pictures/Screenshots/Screenshot%20from%202026-12-05%2000-56-07.png",
+                "appName": "niri",
+                "body": "You can paste the image from the clipboard.",
+                "id": 1,
+                "image": "",
+                "read": false,
+                "summary": "Screenshot captured",
+                "time": 1796396168236,
+                "urgency": 1
+            },
+            {
+                "appIcon": "kdeconnect",
+                "appName": "KDE Connect",
+                "body": "Fortnite EAC Bootloader Troubleshooting (1): This output is fine. The important detail is that the Nyx module doesn't expose its signed loader as boot.loader.systemd-boot.package; it handles installing the signed loader through its own module l…",
+                "id": 10,
+                "image": "image://qsimage/10/1",
+                "read": false,
+                "summary": "ChatGPT",
+                "time": 1796393307275,
+                "urgency": 1
+            },
+            {
+                "appIcon": "kdeconnect",
+                "appName": "KDE Connect",
+                "body": "Enoggera | UV Index: UV will be extreme. Limit sun exposure if possible",
+                "id": 9,
+                "image": "image://qsimage/9/1",
+                "read": false,
+                "summary": "Weather",
+                "time": 1796393274197,
+                "urgency": 1
+            },
+            {
+                "appIcon": "kdeconnect",
+                "appName": "KDE Connect",
+                "body": "Screenshot saved: Tap here to see your screenshot.",
+                "id": 2,
+                "image": "image://qsimage/2/1",
+                "read": false,
+                "summary": "Samsung capture",
+                "time": 1796392677709,
+                "urgency": 1
+            },
+            {
                 "appIcon": "file:///home/stan/Pictures/Screenshots/Screenshot%20from%202026-12-04%2023-29-31.png",
                 "appName": "niri",
                 "body": "You can paste the image from the clipboard.",
