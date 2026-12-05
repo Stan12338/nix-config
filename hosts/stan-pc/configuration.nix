@@ -15,6 +15,7 @@
     ./../../modules/ricing.nix
     ./../../modules/misc.nix
     ./../../modules/flatpak.nix
+    ./../../modules/gaming.nix
   ];
 
   networking.hostName = "stan-pc";
@@ -23,6 +24,7 @@
   coding.enable = true;
   ricing.enable = true;
   misc.enable = true;
+  gaming.enable=true;
   flatpakPackages = {
     enable = true;
   };

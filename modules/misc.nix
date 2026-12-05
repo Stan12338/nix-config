@@ -17,11 +17,13 @@ let
   '';
 in
 {
-  imports = [];
+
 
   options = {
     misc.enable = lib.mkEnableOption "enables misc packages";
   };
+
+
 
   config = lib.mkIf config.misc.enable {
     environment.systemPackages = with pkgs; [
@@ -57,6 +59,8 @@ in
     '';
 
     hardware.keyboard.qmk.enable = true;
+
+
 
     # powerManagement.enable = true;
 

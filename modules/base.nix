@@ -9,14 +9,6 @@
   options.base.enable = lib.mkEnableOption "enables base packages";
 
   config = lib.mkIf config.base.enable {
-    nixpkgs.overlays = [
-      inputs.chaotic.overlays.default
-
-      (final: prev: {
-        epic-games-launcher =
-          final.callPackage ../packages/epic-games-launcher.nix {};
-      })
-    ];
 
     nix.settings.experimental-features = [
       "nix-command"
@@ -58,7 +50,6 @@
       sbctl
     ];
 
-    chaotic.cachyos-eac.enable = true;
 
     boot.kernelPackages = pkgs.linuxPackages_latest;
 
@@ -68,22 +59,6 @@
       extraInstallCommands = ''
         ${pkgs.gnused}/bin/sed -i 's/^default .*/default nixos-*/' /boot/loader/loader.conf
       '';
-    };
-
-    specialisation.eac.configuration = {
-      boot.kernelPackages = lib.mkForce pkgs.linuxPackages_cachyos-eac-bin;
-      boot.loader.systemd-boot.sortKey = "aaa-eac";
-
-      nixpkgs.config.allowUnfreePackages = [
-        "epic-games-launcher"
-      ];
-
-      environment.systemPackages = with pkgs; [
-        epic-games-launcher
-      ];
-
-      hardware.nvidia.branch = "stable";
-      hardware.nvidia.open = lib.mkForce true;
     };
 
     boot.loader.efi.canTouchEfiVariables = true;
