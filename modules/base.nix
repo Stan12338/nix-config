@@ -11,6 +11,11 @@
   config = lib.mkIf config.base.enable {
     nixpkgs.overlays = [
       inputs.chaotic.overlays.default
+
+      (final: prev: {
+        epic-games-launcher =
+          final.callPackage ../packages/epic-games-launcher.nix {};
+      })
     ];
 
     nix.settings.experimental-features = [

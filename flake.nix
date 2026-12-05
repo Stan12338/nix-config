@@ -35,7 +35,7 @@
     #   inputs.nixpkgs.follows = "nixpkgs";
     # };
     spicetify-nix.url = "github:Gerg-L/spicetify-nix";
-    nixcord.url = "github:FlameFlag/nixcord";
+    # nixcord.url = "github:FlameFlag/nixcord";
     nix-flatpak.url = "github:gmodena/nix-flatpak/?ref=latest";
     lazyvim.url = "github:pfassina/lazyvim-nix";
     ani-cli-src = {
@@ -57,7 +57,7 @@
       zen-browser,
       quickshell,
       spicetify-nix,
-      nixcord,
+      # nixcord,
       nix-flatpak,
       lazyvim,
       # mangowm,

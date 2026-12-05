@@ -1,7 +1,7 @@
 {config, pkgs, inputs, lib,  ...}:
 
 {
-  imports = [ inputs.nixcord.homeModules.nixcord ];
+  # imports = [ inputs.nixcord.homeModules.nixcord ];
 
   options = {
     messaging.enable = lib.mkEnableOption "enables messaging configs and packages";
@@ -13,18 +13,18 @@
       kdePackages.kdeconnect-kde
       localsend
     ];
-    programs.nixcord = {
-      enable = true;
-      vesktop.enable = true;
+    # programs.nixcord = {
+    #   enable = true;
+    #   vesktop.enable = true;
 
-      config = {
-        frameless = true;
+    #   config = {
+    #     frameless = true;
 
-        plugins = {
-          # hideAttachments.enable = true;
-        };
-      };
-    };
+    #     plugins = {
+    #       # hideAttachments.enable = true;
+    #     };
+    #   };
+    # };
   };
 
 
