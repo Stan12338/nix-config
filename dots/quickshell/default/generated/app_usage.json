@@ -6,9 +6,14 @@
             "lastUsed": 1779082150530
         },
         "LocalSend": {
-            "count": 34,
+            "count": 46,
             "firstUsed": 1775385921728,
-            "lastUsed": 1796396170575
+            "lastUsed": 1798107715640
+        },
+        "Megabonk": {
+            "count": 1,
+            "firstUsed": 1797907163515,
+            "lastUsed": 1797907163515
         },
         "Modrinth App": {
             "count": 4,
@@ -21,19 +26,19 @@
             "lastUsed": 1793442995562
         },
         "blender": {
-            "count": 55,
+            "count": 61,
             "firstUsed": 1779263121087,
-            "lastUsed": 1790423223523
+            "lastUsed": 1798620663844
         },
         "brave-browser": {
-            "count": 46,
+            "count": 56,
             "firstUsed": 1775629559811,
-            "lastUsed": 1793419353998
+            "lastUsed": 1798335141482
         },
         "code": {
-            "count": 4,
+            "count": 5,
             "firstUsed": 1775379551928,
-            "lastUsed": 1781354009406
+            "lastUsed": 1797764098967
         },
         "com.github.johnfactotum.Foliate": {
             "count": 2,
@@ -61,39 +66,59 @@
             "lastUsed": 1777081671241
         },
         "dev.zed.Zed": {
-            "count": 116,
+            "count": 136,
             "firstUsed": 1775375334926,
-            "lastUsed": 1796464078941
+            "lastUsed": 1798690490303
         },
         "epic-games-launcher": {
-            "count": 21,
+            "count": 118,
             "firstUsed": 1796383965588,
-            "lastUsed": 1796452172649
+            "lastUsed": 1798678252788
         },
         "floorp": {
             "count": 1,
             "firstUsed": 1790146244885,
             "lastUsed": 1790146244885
         },
+        "horizon-launcher": {
+            "count": 1,
+            "firstUsed": 1796562581784,
+            "lastUsed": 1796562581784
+        },
         "nemo": {
-            "count": 2,
+            "count": 4,
             "firstUsed": 1777238604572,
-            "lastUsed": 1783054924208
+            "lastUsed": 1797420903180
         },
         "net.codelogistics.clicker": {
-            "count": 7,
+            "count": 8,
             "firstUsed": 1782030173804,
-            "lastUsed": 1782112064216
+            "lastUsed": 1796746240401
+        },
+        "oneclient": {
+            "count": 7,
+            "firstUsed": 1797993827835,
+            "lastUsed": 1798589906977
         },
         "org.godotengine.Godot4.6": {
             "count": 3,
             "firstUsed": 1777368904932,
             "lastUsed": 1780120589875
         },
+        "org.kde.dolphin": {
+            "count": 2,
+            "firstUsed": 1797420891479,
+            "lastUsed": 1798614386005
+        },
         "org.kde.kate": {
             "count": 1,
             "firstUsed": 1795351096313,
             "lastUsed": 1795351096313
+        },
+        "org.kde.kdeconnect.app": {
+            "count": 5,
+            "firstUsed": 1796785921690,
+            "lastUsed": 1797851248505
         },
         "org.kde.kinfocenter": {
             "count": 1,
@@ -110,20 +135,25 @@
             "firstUsed": 1782752472626,
             "lastUsed": 1782752472626
         },
+        "org.openrgb.OpenRGB": {
+            "count": 6,
+            "firstUsed": 1797929416763,
+            "lastUsed": 1798609194712
+        },
         "org.prismlauncher.PrismLauncher": {
-            "count": 84,
+            "count": 91,
             "firstUsed": 1775571023090,
-            "lastUsed": 1794999117215
+            "lastUsed": 1798589126885
         },
         "org.vinegarhq.Sober": {
-            "count": 282,
+            "count": 341,
             "firstUsed": 1775466542846,
-            "lastUsed": 1796399581208
+            "lastUsed": 1798619765706
         },
         "proton.vpn.app.gtk": {
-            "count": 40,
+            "count": 74,
             "firstUsed": 1775481396449,
-            "lastUsed": 1795932642684
+            "lastUsed": 1798647211861
         },
         "protonup-qt": {
             "count": 2,
@@ -136,9 +166,9 @@
             "lastUsed": 1779183893660
         },
         "steam": {
-            "count": 14,
+            "count": 25,
             "firstUsed": 1776946381409,
-            "lastUsed": 1793462763567
+            "lastUsed": 1798532966156
         },
         "systemsettings": {
             "count": 1,
@@ -146,14 +176,19 @@
             "lastUsed": 1775629593948
         },
         "vesktop": {
-            "count": 64,
+            "count": 67,
             "firstUsed": 1775920665449,
-            "lastUsed": 1790068998883
+            "lastUsed": 1798634099773
         },
         "via-nativia": {
-            "count": 5,
+            "count": 6,
             "firstUsed": 1779704694253,
-            "lastUsed": 1785413008879
+            "lastUsed": 1797603588913
+        },
+        "vice": {
+            "count": 39,
+            "firstUsed": 1796464472661,
+            "lastUsed": 1798648007851
         },
         "vlc": {
             "count": 3,
@@ -166,9 +201,9 @@
             "lastUsed": 1789030361306
         },
         "zen-beta": {
-            "count": 9,
+            "count": 10,
             "firstUsed": 1790173913327,
-            "lastUsed": 1793419391528
+            "lastUsed": 1796862300861
         }
     }
 }

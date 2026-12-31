@@ -1,6 +1,7 @@
 [config.wallpaper]
-command = "qs ipc call wallpaper set {{image}}"
-set = true
+set = false
+command = "qs"
+arguments = ["ipc", "call", "wallpaper", "set"]
 
 [templates.hyprland]
 input_path = '~/.config/matugen/templates/hyprland-colors.conf'

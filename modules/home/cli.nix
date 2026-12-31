@@ -48,6 +48,8 @@
         cmatrix = "cmatrix -C blue";
         zen = "zen-beta";
         ff = "fastfetch";
+        killfortnite = "pkill -9 -f 'FortniteClient-Win64-Shipping'";
+        updateepic = "~/nixos/scripts/update-epic";
       };
       history.size = 10000;
       history.ignoreAllDups = true;

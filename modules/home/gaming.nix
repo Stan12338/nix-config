@@ -14,5 +14,9 @@
 
     ];
 
+    home.sessionVariables = {
+      VKD3D_DISABLE_EXTENSIONS = "VK_NV_raw_access_chains";
+    };
+
   };
 }

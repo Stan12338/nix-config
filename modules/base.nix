@@ -2,10 +2,6 @@
 { config, pkgs, inputs, lib, ... }:
 
 {
-  imports = [
-    inputs.chaotic.nixosModules.default
-  ];
-
   options.base.enable = lib.mkEnableOption "enables base packages";
 
   config = lib.mkIf config.base.enable {
@@ -48,6 +44,8 @@
       temurin-bin-17
       zulu25
       sbctl
+      jq
+      lm_sensors
     ];
 
 
@@ -59,6 +57,11 @@
       extraInstallCommands = ''
         ${pkgs.gnused}/bin/sed -i 's/^default .*/default nixos-*/' /boot/loader/loader.conf
       '';
+    };
+
+    services.hardware.openrgb = {
+      enable = true;
+      motherboard = "intel";
     };
 
     boot.loader.efi.canTouchEfiVariables = true;
@@ -128,6 +131,7 @@
       enable = true;
       enableSSHSupport = true;
     };
+
 
     services.openssh.enable = true;
 

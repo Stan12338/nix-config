@@ -12,6 +12,7 @@
       zapzap
       kdePackages.kdeconnect-kde
       localsend
+      vesktop
     ];
     # programs.nixcord = {
     #   enable = true;

@@ -3,3 +3,4 @@
 spawn-at-startup "qs"
 spawn-sh-at-startup "wl-paste --type text --watch cliphist store"
 spawn-sh-at-startup "wl-paste --type image --watch cliphist store"
+spawn-at-startup "openrgb" "--profile" "purple"

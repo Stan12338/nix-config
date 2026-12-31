@@ -1,0 +1,42 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+cd ~/nixos
+
+PACKAGE="packages/epic-games-launcher.nix"
+
+echo "Checking latest Epic Games Launcher version..."
+
+URL="https://launcher-public-service-prod06.ol.epicgames.com/launcher/api/installer/download/EpicGamesLauncher-x86_64.AppImage"
+
+LATEST_URL=$(curl -fsSI -L -o /dev/null -w '%{url_effective}' "$URL")
+
+VERSION_ENCODED=$(echo "$LATEST_URL" | sed -E 's#^.*/EGLv2/([^/]+)/Linux/.*#\1#')
+VERSION=$(echo "$VERSION_ENCODED" | sed 's/%2B/+/g')
+
+DOWNLOAD_URL="https://content-download-egs.distro.on.epicgames.com/Builds/EGLv2/$VERSION_ENCODED/Linux/EpicGamesLauncher-x86_64.AppImage"
+
+echo "Latest version: $VERSION"
+echo "Fetching hash..."
+
+HASH=$(nix store prefetch-file --json "$DOWNLOAD_URL" | jq -r '.hash')
+
+if grep -q "version = \"$VERSION\";" "$PACKAGE"; then
+    echo "Already up to date."
+    exit 0
+fi
+
+sed -i \
+    -e "s|version = \".*\";|version = \"$VERSION\";|" \
+    -e "s|hash = \".*\";|hash = \"$HASH\";|" \
+    "$PACKAGE"
+
+echo "Updated package definition."
+echo "Rebuilding EAC specialisation..."
+
+sudo nixos-rebuild switch \
+    --flake ~/nixos#stan-pc \
+    --specialisation eac \
+    --show-trace
+
+echo "Epic Games Launcher updated to $VERSION!"

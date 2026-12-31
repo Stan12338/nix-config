@@ -7281,3 +7281,33 @@
 [33m  WARN[97m scene[0m: QML QQuickImage at @modules/notificationPanel/PanelContent.qml[413:37]: Failed to get image from provider: image://qsimage/11/1
 [33m  WARN[97m scene[0m: QML QQuickImage at @modules/notificationPanel/PanelContent.qml[413:37]: Failed to get image from provider: image://qsimage/11/1
 [32m  INFO[0m: Exiting due to IPC request.
+[32m  INFO[0m: Launching config: "/home/stan/.config/quickshell/default/shell.qml"
+[32m  INFO[0m: Shell ID: "9443168c4e0886ec08bd016e7b545395" Path ID "9443168c4e0886ec08bd016e7b545395"
+[32m  INFO[0m: Saving logs to "/run/user/1000/quickshell/by-id/kic1ev6wqt/log.qslog"
+[32m  INFO[0m: QML tooling support enabled
+[33m  WARN[0m: $HYPRLAND_INSTANCE_SIGNATURE is unset. Cannot connect to hyprland.
+[33m  WARN[97m scene[0m: @modules/bar/Corners.qml[77:13]: TypeError: Cannot read property 'height' of null
+[33m  WARN[97m scene[0m: @modules/bar/Corners.qml[83:13]: TypeError: Cannot read property 'width' of null
+[33m  WARN[97m scene[0m: @modules/bar/Corners.qml[91:13]: TypeError: Cannot read property 'height' of null
+[33m  WARN[97m scene[0m: @modules/bar/Corners.qml[90:13]: TypeError: Cannot read property 'width' of null
+[33m  WARN[97m scene[0m: @modules/bar/Corners.qml[77:13]: TypeError: Cannot read property 'height' of null
+[33m  WARN[97m scene[0m: @modules/bar/Corners.qml[83:13]: TypeError: Cannot read property 'width' of null
+[33m  WARN[97m scene[0m: @modules/bar/Corners.qml[91:13]: TypeError: Cannot read property 'height' of null
+[33m  WARN[97m scene[0m: @modules/bar/Corners.qml[90:13]: TypeError: Cannot read property 'width' of null
+[33m  WARN[97m scene[0m: @modules/bar/Corners.qml[38:-1]: TypeError: Cannot read property 'height' of null
+[33m  WARN[97m scene[0m: @modules/bar/Corners.qml[48:-1]: TypeError: Cannot read property 'height' of null
+[33m  WARN[97m scene[0m: @modules/bar/Corners.qml[57:-1]: TypeError: Cannot read property 'width' of null
+[33m  WARN[97m scene[0m: @modules/bar/Corners.qml[38:-1]: TypeError: Cannot read property 'height' of null
+[33m  WARN[97m scene[0m: @modules/bar/Corners.qml[48:-1]: TypeError: Cannot read property 'height' of null
+[33m  WARN[97m scene[0m: @modules/bar/Corners.qml[57:-1]: TypeError: Cannot read property 'width' of null
+[33m  WARN[97m scene[0m: @services/NotifServer.qml[16:-1]: ReferenceError: Appearance is not defined
+[33m  WARN[97m scene[0m: @modules/overlays/VolumeOsd.qml[44:9]: Unable to assign [undefined] to bool
+[33m  WARN[97m scene[0m: @modules/overlays/VolumeOsd.qml[44:9]: Unable to assign [undefined] to bool
+[32m  INFO[0m: Configuration Loaded
+[33m  WARN[0m: Could not load icon "file:///home/stan/Pictures/Screenshots/Screenshot from 2026-12-31 14-21-23.png" at size QSize(100, 100) from request
+[33m  WARN[0m: Could not load icon "file:///home/stan/Pictures/Screenshots/Screenshot from 2026-12-31 00-33-25.png" at size QSize(100, 100) from request
+[33m  WARN[0m: Requested image from unknown handle "2/1"
+[33m  WARN[0m: Could not load icon "file:///home/stan/Pictures/Screenshots/Screenshot from 2026-12-30 22-34-53.png" at size QSize(100, 100) from request
+[33m  WARN[97m scene[0m: QML QQuickImage at @modules/notificationPanel/PanelContent.qml[413:37]: Failed to get image from provider: image://qsimage/2/1
+[33m  WARN[97m scene[0m: QML QQuickImage at @modules/notificationPanel/PanelContent.qml[413:37]: Failed to get image from provider: image://qsimage/2/1
+[32m  INFO[97m qml[0m: Detected Niri

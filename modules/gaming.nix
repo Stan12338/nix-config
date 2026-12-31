@@ -19,6 +19,11 @@
       })
     ];
 
+    environment.systemPackages = with pkgs; [
+      inputs.oneclient.packages.${pkgs.stdenv.hostPlatform.system}.default
+      inputs.bedrock-on-linux.packages.x86_64-linux.default
+    ];
+
     chaotic.cachyos-eac.enable = true;
     services.vice.enable=true;
 
@@ -33,9 +38,6 @@
       environment.systemPackages = with pkgs; [
         epic-games-launcher
       ];
-
-      hardware.nvidia.branch = "stable";
-      hardware.nvidia.open = lib.mkForce true;
     };
 
 

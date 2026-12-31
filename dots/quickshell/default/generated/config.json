@@ -1,14 +1,14 @@
 {
     "config": {
-        "autoClearDays": 3,
+        "autoClearDays": 1,
         "barBgEnabled": true,
         "barType": "floating",
         "fakedows": false,
         "isDark": true,
         "overlayOpacity": 1,
-        "overlayedImage": "/home/stan/Downloads/METAL BUILD Devise Exia_11image.jpg",
+        "overlayedImage": "/home/stan/mpv-shot0004.jpg",
         "scheme": "scheme-tonal-spot",
         "silent": false,
-        "wallpaper": "/home/stan/Pictures/Wallpapers/wp12329531.png"
+        "wallpaper": "/home/stan/Pictures/Wallpapers/gquuuuuux4.jpg"
     }
 }

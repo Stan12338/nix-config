@@ -26,6 +26,7 @@
       url = "github:Wyze3306/BedrockOnLinux";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    oneclient.url = "github:Polyfrost/OneLauncher";
 
     quickshell = {
       url = "git+https://git.outfoxxed.me/outfoxxed/quickshell";
@@ -64,6 +65,8 @@
       lazyvim,
       # mangowm,
       bedrock-on-linux,
+      vice,
+      oneclient,
       ...
     }@inputs:
     let

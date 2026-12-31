@@ -118,7 +118,7 @@ Singleton {
         stdout: StdioCollector {
             id: outputCollector
             onStreamFinished: {
-                root.maxAvailableCpuString = (parseFloat(outputCollector.text) / 1000).toFixed(0) + " GHz"
+                root.maxAvailableCpuString = (parseFloat(outputCollector.text) / 1000).toFixed(1) + " GHz"
             }
         }
     }

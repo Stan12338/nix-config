@@ -11,7 +11,7 @@
     ./../../modules/base.nix
     ./../../modules/fonts.nix
     ./../../modules/coding.nix
-    ./../../modules/nvidia.nix
+    # ./../../modules/nvidia.nix
     ./../../modules/ricing.nix
     ./../../modules/misc.nix
     ./../../modules/flatpak.nix
@@ -20,7 +20,7 @@
 
   networking.hostName = "stan-pc";
   base.enable = true;
-  nvidia.enable = true;
+  # nvidia.enable = true;
   coding.enable = true;
   ricing.enable = true;
   misc.enable = true;

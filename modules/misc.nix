@@ -51,7 +51,6 @@ in
       theclicker
       libei
       hyprpicker
-      inputs.bedrock-on-linux.packages.x86_64-linux.default
     ];
 
     services.udev.extraRules = ''
